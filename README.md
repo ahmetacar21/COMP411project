@@ -6,28 +6,6 @@ The project was developed by **Ahmet Faruk Acar** and **Jiangfan Tang** for the 
 
 ---
 
-## Project Structure
-
-comp411/
-│
-├── run_demo.py # Main demo script (OpenCV pipeline)
-│
-├── photos/ # Dataset collected and labeled by us
-│ ├── corners.json # Corner regressor labels
-│ ├── labels.json # Sticker classifier labels
-│ └── *.jpg # Cube images
-│
-├── corner_regressor/ # Corner detection model
-│ └── (training notebooks & saved model)
-│
-├── sticker_classifier/ # Sticker color classification model
-│ └── sticker_classifier.ipynb
-│
-└── rubikscube/ # Neural solver using commutators
-└── (scramble generation, labeling, training code)
-
----
-
 ## Components
 
 ### 1. `rubikscube/` – Neural Cube Solver
