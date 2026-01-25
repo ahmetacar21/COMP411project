@@ -1,4 +1,4 @@
-# Rubik’s Cube Solver with Vision and Commutator-Based Neural Planning
+# Rubik’s Cube Solving with Neural Networks and Commutators
 
 This project is an end-to-end Rubik’s Cube solving system that combines computer vision and neural networks with a commutator-based solving strategy. It detects the state of a real Rubik’s Cube using a camera, constructs a virtual cube representation, and predicts the sequence of commutators required to solve the cube.
 
@@ -99,8 +99,10 @@ This launches the camera interface and starts the Rubik’s Cube scanning and so
 
 ## Authors
 
-- **Ahmet Faruk Acar**  
+- **Ahmet Faruk Acar** 
 - **Jiangfan Tang**
+
+Contact: ahmetacar21@ku.edu.tr
 
 Koç University  
 Comp411 / Comp511 – Fall 2025
