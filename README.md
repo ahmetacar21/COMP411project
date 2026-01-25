@@ -101,20 +101,6 @@ This launches the camera interface and starts the Rubik’s Cube scanning and so
 6. **Output solution**  
    The solver outputs the ordered list of commutators that should be applied to solve the physical Rubik’s Cube.
 
-This provides a complete real-world → virtual → solution pipeline.
-
----
-
-## Key Features
-
-- Vision-based Rubik’s Cube state acquisition  
-- Corner detection using deep learning  
-- Sticker color classification via CNN  
-- Virtual cube construction  
-- Neural commutator-based solver  
-- Beam search planning  
-- Real-time OpenCV interface  
-
 ---
 
 ## Authors
