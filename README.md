@@ -57,7 +57,7 @@ After downloading, place it in: corner_regressor/
 
 ## Dataset (Photos Folder)
 
-The `photos/` folder contains the dataset that was fully collected and labeled by us.  
+The `photos/` folder contains the dataset that was fully collected and labeled by us (191 images).  
 It includes:
 
 - Raw images of the Rubik’s Cube faces  
@@ -66,9 +66,7 @@ It includes:
 
 Due to its large size, the `photos/` folder is not hosted directly on GitHub.
 
-You can download the dataset from:
-
-- 📂 [Photos Dataset (Google Drive)](https://drive.google.com/drive/folders/1wKupvvf9FmLMoeyttxi4RfqauMbHN0B0?usp=drive_link)
+Contact ahmetacar21@ku.edu.tr if you are interested in the dataset.
 
 ## Running the Demo
 
