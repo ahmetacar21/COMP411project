@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Large datasets
+photos/
+
+# Large trained model (only this one)
+corner_regressor/corner_regressor.keras
+
+# Output folders
+capture_out/
+
+# Cache / junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
