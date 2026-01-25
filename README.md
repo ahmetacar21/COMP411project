@@ -52,10 +52,17 @@ Attention Based Solver -> rubikscube/solver_assets/piece_transformer.keras
 Corner Regressor -> 🔗 [Corner Regressor Model (Google Drive)](https://drive.google.com/file/d/1UoBeWHQLvgtA1MUu7uwdm_T71YFvAWQ5/view?usp=drive_link) (After downloading, place it in: corner_regressor/)
 Sticker Classifier -> sticker_classifier/sticker_classifier.keras
 
-## Dataset
+## Dataset (Photos Folder)
 
-Dataset contains 191 images that were collected and labeled by us.  
-Contact ahmetacar21@ku.edu.tr if you are interested in the dataset.
+The `photos/` folder contains the dataset that was fully collected and labeled by us (191 images).  
+It includes:
+
+- Raw images of the Rubik’s Cube faces  
+- `corners.json` for corner regressor labels  
+- `labels.json` for sticker classifier labels
+- 
+You can download the dataset from:
+- 📂 [Photos Dataset (Google Drive)](PASTE_YOUR_DRIVE_LINK_HERE)
 
 ## Running the Demo
 
