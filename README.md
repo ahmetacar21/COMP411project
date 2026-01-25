@@ -46,6 +46,29 @@ Pipeline:
 Sticker labels are stored in `labels.json` inside the `photos/` folder.
 
 ---
+## Pretrained Models
+
+The corner regressor model is too large to be hosted directly on GitHub.
+
+Download it from:
+- 🔗 [Corner Regressor Model (Google Drive)](https://drive.google.com/file/d/1UoBeWHQLvgtA1MUu7uwdm_T71YFvAWQ5/view?usp=drive_link)
+
+After downloading, place it in: corner_regressor/
+
+## Dataset (Photos Folder)
+
+The `photos/` folder contains the dataset that was fully collected and labeled by us.  
+It includes:
+
+- Raw images of the Rubik’s Cube faces  
+- `corners.json` for corner regressor labels  
+- `labels.json` for sticker classifier labels  
+
+Due to its large size, the `photos/` folder is not hosted directly on GitHub.
+
+You can download the dataset from:
+
+- 📂 [Photos Dataset (Google Drive)](https://drive.google.com/drive/folders/1wKupvvf9FmLMoeyttxi4RfqauMbHN0B0?usp=drive_link)
 
 ## Running the Demo
 
